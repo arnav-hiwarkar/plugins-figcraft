@@ -6,7 +6,9 @@ workflows:
     '.github/workflows/cache-prune.yml':
         - 'step-security/harden-runner@v2.23.0'
         - 'storytold/craft-common-actions@main'
-    '.github/workflows/ci.yml': []
+    '.github/workflows/ci.yml':
+        - 'actions/checkout@v7.0.1'
+        - 'step-security/harden-runner@v2.23.0'
     '.github/workflows/freebsd.yml': []
     '.github/workflows/house-rules.yml': []
     '.github/workflows/lockfile.yml':
